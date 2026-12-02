@@ -53,8 +53,6 @@
   <path d="M18 18h108" stroke="url(#accent)" stroke-width="2"/>
   <path d="M315 68h106l-51 48h-83z" fill="url(#grid)"/>
 
-  <circle cx="22" cy="40" r="4" fill="var(--green)"/>
-  <text x="34" y="44" class="mono blue" font-size="11.5" font-weight="700" letter-spacing=".55">$0NU / DEVELOPER PORTFOLIO</text>
   <text x="422" y="44" class="mono muted" text-anchor="end" font-size="11.5" font-weight="650">Kolkata, India</text>
   <text x="17" y="100" font-size="58" font-weight="760" letter-spacing="-3.1">Tuhin Das</text>
   <text x="20" y="129" font-size="22" font-weight="620">Open-source systems builder</text>
