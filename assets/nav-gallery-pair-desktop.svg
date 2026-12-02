@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="338" height="78" viewBox="0 0 338 78" role="img" aria-labelledby="title">
+<title id="title">Work gallery</title>
+<style>
+svg{--face:#f4f8fb;--base:#dbe5ee;--ink:#162638;--accent:#106b50;--shadow:#8194a6}
+@media(prefers-color-scheme:dark){svg{--face:#192634;--base:#0e1725;--ink:#f1f7ff;--accent:#82ecba;--shadow:#050a11}}
+text{font-family:system-ui,sans-serif;fill:var(--ink);font-weight:750}
+.tag{fill:var(--accent);letter-spacing:1px}
+.icon,.arrow{fill:none;stroke:var(--accent);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;transform-box:fill-box;transform-origin:center}
+.shine{stroke:var(--accent);stroke-width:1.5;fill:none;opacity:.7}
+@media(prefers-reduced-motion:no-preference){.icon,.arrow{animation:lift 4.8s ease-in-out infinite}.shine{animation:shine 4.8s ease-in-out infinite}}
+@keyframes lift{0%,100%{transform:none}50%{transform:translateY(-2px) scale(1.05)}}
+@keyframes shine{0%,100%{opacity:.3}50%{opacity:1}}
+</style>
+<defs><linearGradient id="surface" x2="0" y2="100%"><stop stop-color="var(--face)"/><stop offset="1" stop-color="var(--base)"/></linearGradient></defs>
+<path d="M12 8H326L336 18V66L326 76H12L2 66V18Z" fill="var(--shadow)" opacity=".8"/>
+<path d="M12 2H326L336 12V60L326 70H12L2 60V12Z" fill="url(#surface)" stroke="var(--accent)" stroke-width="1.2"/>
+<path d="M15 6H323L332 15V57L323 66H15L6 57V15Z" fill="none" stroke="var(--accent)" stroke-opacity=".24"/>
+<path class="shine" d="M5 20V13l8-8h22 M333 20V13l-8-8h-22 M5 52v7l8 8h22 M333 52v7l-8 8h-22"/>
+<g transform="translate(39 36)"><path class="icon" d="M-11 -9H11V9H-11Z M-10 7l7-7 4 4 3-3 6 6 M5 -4h2"/></g>
+<path d="M66 15V56" stroke="var(--accent)" opacity=".35"/><text class="tag" x="82" y="28" font-size="10">02 / PORTFOLIO</text><text x="82" y="50" font-size="21">Work gallery</text><path class="arrow" d="M299 43l13-13m-11 0h11v11"/>
+</svg>
