@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 900px)" srcset="./assets/hero-manga-mobile.svg">
-    <img src="./assets/hero-manga.svg" alt="Tuhin Das, also known as $0NU. Open-source systems builder in Kolkata, India.">
+    <source media="(max-width: 900px)" srcset="./assets/hero-manga-v2-mobile.svg">
+    <img src="./assets/hero-manga-v2.svg" alt="Tuhin Das, also known as $0NU. Open-source systems builder in Kolkata, India.">
   </picture>
 </p>
 
