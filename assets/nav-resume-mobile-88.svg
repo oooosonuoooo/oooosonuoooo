@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="62" viewBox="0 0 126 88" role="img" aria-labelledby="title">
+<title id="title">Résumé</title>
+<style>
+svg {--face:#f4f8fb;--base:#dbe5ee;--ink:#162638;--accent:#086487;--shadow:#8194a6}
+@media(prefers-color-scheme:dark){svg{--face:#192634;--base:#0e1725;--ink:#f1f7ff;--accent:#73dcff;--shadow:#050a11}}
+text{font-family:system-ui,sans-serif;fill:var(--ink);text-anchor:middle;font-weight:750}
+.icon{fill:none;stroke:var(--accent);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;transform-box:fill-box;transform-origin:center}
+.shine{stroke:var(--accent);stroke-width:1.5;fill:none;opacity:.7}
+@media(prefers-reduced-motion:no-preference){.icon{animation:lift 4.8s ease-in-out infinite}.shine{animation:shine 4.8s ease-in-out infinite}}
+@keyframes lift{0%,100%{transform:none}50%{transform:translateY(-2px) scale(1.05)}}
+@keyframes shine{0%,100%{opacity:.3}50%{opacity:1}}
+</style>
+<defs><linearGradient id="surface" x2="0" y2="100%"><stop stop-color="var(--face)"/><stop offset="1" stop-color="var(--base)"/></linearGradient></defs>
+<path d="M11 8H115L124 17V75L115 85H11L2 75V17Z" fill="var(--shadow)" opacity=".8"/>
+<path d="M11 2H115L124 11V69L115 79H11L2 69V11Z" fill="url(#surface)" stroke="var(--accent)" stroke-width="1.2"/>
+<path d="M14 6H112L120 14V66L112 75H14L6 66V14Z" fill="none" stroke="var(--accent)" stroke-opacity=".24"/>
+<path class="shine" d="M5 18V12l7-7h19m90 13V12l-7-7H95M5 63v5l7 7h19m90-12v5l-7 7H95"/>
+<g transform="translate(63 30)"><path class="icon" d="M-7 -10H2L8 -4V10H-7Z M2 -10v6h6 M-3 1h7m-7 4h7"/></g>
+<text x="63" y="59" font-size="15">Résumé</text>
+<path d="M51 68H75" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
