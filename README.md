@@ -1,14 +1,14 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 900px)" srcset="./assets/hero-manga-v2-mobile.svg">
+    <source media="(max-width: 900px)" srcset="./assets/hero-mobile-depth.svg">
     <img src="./assets/hero-manga-v2.svg" alt="Tuhin Das, also known as $0NU. Open-source systems builder in Kolkata, India.">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://drive.google.com/drive/folders/1MiTmV6D5hdOE4-om9eJdjg82zzI7LsYc?usp=sharing"><img src="./assets/nav-resume.svg" width="226" alt="Résumé"></a>
-  <a href="https://drive.google.com/drive/folders/19pjViIKyjfyRd-ovCmQJS_MXIs93l74Q?usp=sharing"><img src="./assets/nav-gallery.svg" width="226" alt="Work gallery"></a>
-  <a href="https://github.com/oooosonuoooo?tab=repositories"><img src="./assets/nav-repositories.svg" width="226" alt="Repositories"></a>
+  <a href="https://drive.google.com/drive/folders/1MiTmV6D5hdOE4-om9eJdjg82zzI7LsYc?usp=sharing"><picture><source media="(max-width: 420px)" srcset="./assets/nav-resume-mobile-88.svg"><source media="(max-width: 900px)" srcset="./assets/nav-resume-mobile-126.svg"><img src="./assets/nav-resume.svg" alt="Résumé"></picture></a>
+  <a href="https://drive.google.com/drive/folders/19pjViIKyjfyRd-ovCmQJS_MXIs93l74Q?usp=sharing"><picture><source media="(max-width: 420px)" srcset="./assets/nav-gallery-mobile-88.svg"><source media="(max-width: 900px)" srcset="./assets/nav-gallery-mobile-126.svg"><img src="./assets/nav-gallery.svg" alt="Work gallery"></picture></a>
+  <a href="https://github.com/oooosonuoooo?tab=repositories"><picture><source media="(max-width: 420px)" srcset="./assets/nav-repositories-mobile-88.svg"><source media="(max-width: 900px)" srcset="./assets/nav-repositories-mobile-126.svg"><img src="./assets/nav-repositories.svg" alt="Repositories"></picture></a>
 </p>
 
 <p align="center"><picture><img src="./assets/motion-rail.svg" alt=""></picture></p>
