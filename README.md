@@ -43,15 +43,3 @@ I completed a diploma in **automobile engineering**. My creative work includes p
   <a href="https://drkeshavdigga.in/"><picture><source media="(max-width: 600px)" srcset="./assets/live-dr-keshav-digga-mobile.svg"><img src="./assets/live-dr-keshav-digga.svg" width="392" alt="Dr. Keshav Digga healthcare website. Visit the live site."></picture></a>
   <a href="https://drajitamishrdigga.co.in/"><picture><source media="(max-width: 600px)" srcset="./assets/live-dr-ajita-mishra-digga-mobile.svg"><img src="./assets/live-dr-ajita-mishra-digga.svg" width="392" alt="Dr. Ajita Mishra Digga healthcare website. Visit the live site."></picture></a>
 </p>
-
-### Open-source work
-
-<p align="center"><picture><img src="./assets/motion-rail.svg" alt=""></picture></p>
-
-- **[Wall Blazer](https://github.com/oooosonuoooo/Wall-Blazer)** runs video playlists, streams and web pages as live wallpapers on Linux.
-- **[Kali Splash Pro](https://github.com/oooosonuoooo/Kali-Splash-Pro)** manages the boot splash screen on Kali Linux XFCE with systemd.
-- **[Friday Local LLM](https://github.com/oooosonuoooo/friday-local-llm)** documents how to configure and run a local AI assistant.
-
-<p align="center"><picture><img src="./assets/neon-divider.svg" alt=""></picture></p>
-
-<p align="center"><em>Understand, build, test, automate, repeat.</em></p>
