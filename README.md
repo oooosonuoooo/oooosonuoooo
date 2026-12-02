@@ -17,9 +17,9 @@ I'm a software developer in Kolkata, India. I build Linux desktop tools and use 
 
 I completed a diploma in **automobile engineering**. My creative work includes photo and video editing, marketing automation and 3D CAD in SolidWorks.
 
-## Technology stack
-
 <p align="center"><picture><img src="./assets/motion-rail.svg" alt=""></picture></p>
+
+## Technology stack
 
 <p align="center">
   <picture>
@@ -28,9 +28,9 @@ I completed a diploma in **automobile engineering**. My creative work includes p
   </picture>
 </p>
 
-## Selected projects
-
 <p align="center"><picture><img src="./assets/motion-rail.svg" alt=""></picture></p>
+
+## Selected projects
 
 <p align="center">
   <a href="https://ethnicbnb.com/"><picture><source media="(max-width: 600px)" srcset="./assets/live-ethnicbnb-mobile.svg"><img src="./assets/live-ethnicbnb.svg" width="392" alt="EthnicBNB, a heritage-stay booking platform. Visit the live site."></picture></a>
