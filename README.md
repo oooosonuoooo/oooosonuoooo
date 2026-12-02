@@ -43,3 +43,7 @@ I completed a diploma in **automobile engineering**. My creative work includes p
   <a href="https://drkeshavdigga.in/"><picture><source media="(max-width: 600px)" srcset="./assets/live-dr-keshav-digga-mobile.svg"><img src="./assets/live-dr-keshav-digga.svg" width="392" alt="Dr. Keshav Digga healthcare website. Visit the live site."></picture></a>
   <a href="https://drajitamishrdigga.co.in/"><picture><source media="(max-width: 600px)" srcset="./assets/live-dr-ajita-mishra-digga-mobile.svg"><img src="./assets/live-dr-ajita-mishra-digga.svg" width="392" alt="Dr. Ajita Mishra Digga healthcare website. Visit the live site."></picture></a>
 </p>
+
+<p align="center"><picture><img src="./assets/neon-divider.svg" alt=""></picture></p>
+
+<p align="center"><em>Understand, build, test, automate, repeat.</em></p>
