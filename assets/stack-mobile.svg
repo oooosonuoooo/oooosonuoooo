@@ -82,6 +82,34 @@
     .heading { font-size: 23px; font-weight: 700; }
     .chip > rect { fill: var(--chip); stroke: var(--chip-border); }
     .chip > text { font-size: 19px; font-weight: 600; }
+
+    /* Staggered technology badge animation; original geometry stays intact. */
+    @media (prefers-reduced-motion: no-preference) {
+      .chip > rect, .chip > use, .chip > text {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation-duration: 6s;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+        animation-delay: var(--badge-delay, 0s);
+      }
+      .chip > rect { animation-name: badge-border-wave; }
+      .chip > use { animation-name: badge-icon-wave; }
+      .chip > text { animation-name: badge-label-wave; }
+    }
+    @keyframes badge-border-wave {
+      0%, 19%, 100% { stroke: var(--chip-border); stroke-width: 1; transform: none; }
+      8% { stroke: var(--accent); stroke-width: 1.8; transform: scale(.985, .94); }
+    }
+    @keyframes badge-icon-wave {
+      0%, 19%, 100% { transform: none; }
+      8% { transform: translateY(-1px) rotate(-7deg) scale(1.16); }
+      13% { transform: rotate(3deg) scale(1.04); }
+    }
+    @keyframes badge-label-wave {
+      0%, 19%, 100% { transform: none; }
+      8% { transform: translateX(2px); }
+    }
   </style>
   <defs>
     <linearGradient id="python-blue" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.562541,0,0,0.567972,-14.99112,-11.702371)" x1="26.648937" y1="20.603781" x2="135.66525" y2="114.39767"><stop offset="0" style="stop-color:#5a9fd4;stop-opacity:1;"/><stop offset="1" style="stop-color:#306998;stop-opacity:1;"/></linearGradient>
@@ -118,52 +146,52 @@
     <text class="index" x="18" y="36">01</text>
     <text class="heading" x="47" y="37">Programming &amp; web</text>
     <text class="count" x="420" y="36" text-anchor="end">10 TOOLS</text>
-    <g class="chip" transform="translate(16 53)">
+    <g class="chip" transform="translate(16 53)" style="--badge-delay: 0.00s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-python" x="11" y="8" width="24" height="22"/>
       <text x="45" y="26">Python</text>
     </g>
-    <g class="chip" transform="translate(223 53)">
+    <g class="chip" transform="translate(223 53)" style="--badge-delay: 0.23s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-php" x="11" y="8" width="24" height="22"/>
       <text x="45" y="26">PHP</text>
     </g>
-    <g class="chip" transform="translate(16 96)">
+    <g class="chip" transform="translate(16 96)" style="--badge-delay: 0.46s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-javascript" x="11" y="8" width="24" height="22"/>
       <text x="45" y="26">JavaScript</text>
     </g>
-    <g class="chip" transform="translate(223 96)">
+    <g class="chip" transform="translate(223 96)" style="--badge-delay: 0.69s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-typescript" x="11" y="8" width="24" height="22"/>
       <text x="45" y="26">TypeScript</text>
     </g>
-    <g class="chip" transform="translate(16 139)">
+    <g class="chip" transform="translate(16 139)" style="--badge-delay: 0.92s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-nodedotjs" x="11" y="8" width="24" height="22"/>
       <text x="45" y="26">Node.js</text>
     </g>
-    <g class="chip" transform="translate(223 139)">
+    <g class="chip" transform="translate(223 139)" style="--badge-delay: 1.15s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-go" x="9" y="8" width="30" height="22"/>
       <text x="45" y="26">Go</text>
     </g>
-    <g class="chip" transform="translate(16 182)">
+    <g class="chip" transform="translate(16 182)" style="--badge-delay: 1.38s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-gnubash" x="11" y="8" width="24" height="22"/>
       <text x="45" y="26">Bash</text>
     </g>
-    <g class="chip" transform="translate(223 182)">
+    <g class="chip" transform="translate(223 182)" style="--badge-delay: 1.61s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-html5" x="11" y="8" width="24" height="22"/>
       <text x="45" y="26">HTML5</text>
     </g>
-    <g class="chip" transform="translate(16 225)">
+    <g class="chip" transform="translate(16 225)" style="--badge-delay: 1.84s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-css3" x="11" y="8" width="24" height="22"/>
       <text x="45" y="26">CSS3</text>
     </g>
-    <g class="chip" transform="translate(223 225)">
+    <g class="chip" transform="translate(223 225)" style="--badge-delay: 2.07s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-rust" x="9" y="6" width="28" height="26"/>
       <text x="45" y="26">Rust</text>
@@ -179,52 +207,52 @@
     <text class="index" x="18" y="36">02</text>
     <text class="heading" x="47" y="37">Development &amp; systems</text>
     <text class="count" x="420" y="36" text-anchor="end">10 TOOLS</text>
-    <g class="chip" transform="translate(16 53)">
+    <g class="chip" transform="translate(16 53)" style="--badge-delay: 2.30s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-linux" x="11" y="8" width="24" height="22"/>
       <text x="45" y="26">Linux</text>
     </g>
-    <g class="chip" transform="translate(223 53)">
+    <g class="chip" transform="translate(223 53)" style="--badge-delay: 2.53s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-kalilinux" x="11" y="8" width="24" height="22"/>
       <text x="45" y="26">Kali Linux</text>
     </g>
-    <g class="chip" transform="translate(16 96)">
+    <g class="chip" transform="translate(16 96)" style="--badge-delay: 2.76s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-git" x="11" y="8" width="24" height="22"/>
       <text x="45" y="26">Git</text>
     </g>
-    <g class="chip" transform="translate(223 96)">
+    <g class="chip" transform="translate(223 96)" style="--badge-delay: 2.99s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-github" x="11" y="8" width="24" height="22"/>
       <text x="45" y="26">GitHub</text>
     </g>
-    <g class="chip" transform="translate(16 139)">
+    <g class="chip" transform="translate(16 139)" style="--badge-delay: 3.22s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-githubactions" x="11" y="8" width="24" height="22"/>
       <text x="45" y="26">GitHub Actions</text>
     </g>
-    <g class="chip" transform="translate(223 139)">
+    <g class="chip" transform="translate(223 139)" style="--badge-delay: 3.45s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-systemd" x="9" y="8" width="30" height="22"/>
       <text x="45" y="26">systemd</text>
     </g>
-    <g class="chip" transform="translate(16 182)">
+    <g class="chip" transform="translate(16 182)" style="--badge-delay: 3.68s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-gtk" x="11" y="8" width="24" height="22"/>
       <text x="45" y="26">GTK</text>
     </g>
-    <g class="chip" transform="translate(223 182)">
+    <g class="chip" transform="translate(223 182)" style="--badge-delay: 3.91s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-xdotorg" x="11" y="8" width="24" height="22"/>
       <text x="45" y="26">X11</text>
     </g>
-    <g class="chip" transform="translate(16 225)">
+    <g class="chip" transform="translate(16 225)" style="--badge-delay: 4.14s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-automation" x="11" y="8" width="24" height="22"/>
       <text x="45" y="26">Automation</text>
     </g>
-    <g class="chip" transform="translate(223 225)">
+    <g class="chip" transform="translate(223 225)" style="--badge-delay: 4.37s">
       <rect width="199" height="38" rx="8"/>
       <use href="#logo-qa" x="11" y="8" width="24" height="22"/>
       <text x="45" y="26">Software QA</text>
