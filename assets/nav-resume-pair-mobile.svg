@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="88" viewBox="0 0 196 88" role="img" aria-labelledby="title">
+<title id="title">Résumé</title>
+<style>
+svg{--face:#f4f8fb;--base:#dbe5ee;--ink:#162638;--accent:#086487;--shadow:#8194a6}
+@media(prefers-color-scheme:dark){svg{--face:#192634;--base:#0e1725;--ink:#f1f7ff;--accent:#73dcff;--shadow:#050a11}}
+text{font-family:system-ui,sans-serif;fill:var(--ink);font-weight:750}
+.tag{fill:var(--accent);letter-spacing:1px}
+.icon,.arrow{fill:none;stroke:var(--accent);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;transform-box:fill-box;transform-origin:center}
+.shine{stroke:var(--accent);stroke-width:1.5;fill:none;opacity:.7}
+@media(prefers-reduced-motion:no-preference){.icon,.arrow{animation:lift 4.8s ease-in-out infinite}.shine{animation:shine 4.8s ease-in-out infinite}}
+@keyframes lift{0%,100%{transform:none}50%{transform:translateY(-2px) scale(1.05)}}
+@keyframes shine{0%,100%{opacity:.3}50%{opacity:1}}
+</style>
+<defs><linearGradient id="surface" x2="0" y2="100%"><stop stop-color="var(--face)"/><stop offset="1" stop-color="var(--base)"/></linearGradient></defs>
+<path d="M12 8H184L194 18V76L184 86H12L2 76V18Z" fill="var(--shadow)" opacity=".8"/>
+<path d="M12 2H184L194 12V70L184 80H12L2 70V12Z" fill="url(#surface)" stroke="var(--accent)" stroke-width="1.2"/>
+<path d="M15 6H181L190 15V67L181 76H15L6 67V15Z" fill="none" stroke="var(--accent)" stroke-opacity=".24"/>
+<path class="shine" d="M5 20V13l8-8h22 M191 20V13l-8-8h-22 M5 62v7l8 8h22 M191 62v7l-8 8h-22"/>
+<g transform="translate(98 26)"><path class="icon" d="M-7 -10H2L8 -4V10H-7Z M2 -10v6h6 M-3 1h7m-7 4h7"/></g>
+<text class="tag" x="98" y="47" font-size="9" text-anchor="middle">01 / CAREER</text><text x="98" y="66" font-size="17" text-anchor="middle">Résumé</text><path class="arrow" d="M169 28l9-9m-8 0h8v8"/>
+</svg>
