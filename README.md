@@ -11,6 +11,8 @@
   <a href="https://github.com/oooosonuoooo?tab=repositories"><img src="./assets/nav-repositories.svg" width="226" alt="Repositories"></a>
 </p>
 
+<p align="center"><picture><img src="./assets/motion-rail.svg" alt=""></picture></p>
+
 ## About
 
 I'm a software developer in Kolkata, India. I build Linux desktop tools and use scripting, system services and local AI tooling to automate day-to-day work. Manual QA and workflow testing are part of how I build and troubleshoot software.
