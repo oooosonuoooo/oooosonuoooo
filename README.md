@@ -13,8 +13,6 @@
 
 ## About
 
-<p align="center"><picture><img src="./assets/motion-rail.svg" alt=""></picture></p>
-
 I'm a software developer in Kolkata, India. I build Linux desktop tools and use scripting, system services and local AI tooling to automate day-to-day work. Manual QA and workflow testing are part of how I build and troubleshoot software.
 
 I completed a diploma in **automobile engineering**. My creative work includes photo and video editing, marketing automation and 3D CAD in SolidWorks.
