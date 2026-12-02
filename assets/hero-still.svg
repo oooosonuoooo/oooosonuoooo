@@ -53,8 +53,6 @@
   <path d="M30 20h114" stroke="url(#accent)" stroke-width="2"/>
   <path d="M732 21h106l-80 61h-85zM438 236h111l-88 65h-92z" fill="url(#grid)"/>
 
-  <circle cx="34" cy="49" r="4" fill="var(--green)"/>
-  <text x="48" y="53" class="mono blue" font-size="13" font-weight="700" letter-spacing="1.4">$0NU / DEVELOPER PORTFOLIO</text>
   <text x="30" y="126" font-size="73" font-weight="760" letter-spacing="-4.2">Tuhin Das</text>
   <text x="34" y="164" font-size="23" font-weight="620">Open-source systems builder</text>
   <text x="34" y="190" class="muted" font-size="16" font-weight="500">Linux systems · Software QA · Automation</text>
